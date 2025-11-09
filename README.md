@@ -1,1 +1,1 @@
-# Web-Programming
+# SMARTQUIZ Project
